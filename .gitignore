@@ -1,0 +1,8 @@
+client/node_modules/
+server/node_modules/
+node_modules/
+RAG_backend/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store
+.env
